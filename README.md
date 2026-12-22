@@ -1,7 +1,5 @@
-# Udacity-AWS--Machine-Learning-Fundamentals--Project-Predict-Bike-Sharing-Demand-with-AutoGluon
-Tabular ML project predicting bike sharing demand with AutoGluon for the Udacity / AWS AI &amp; ML Scholarship AWS Machine Learning Fundamentals Nanodegree
-
-# Predict Bike Sharing Demand with AutoGluon
+# Udacity AWS AI ML Scholarship Program <br> AWS Machine Learning Fundamentals Nanodegree
+# Project: Predict Bike Sharing Demand with AutoGluon
 
 A project submission for the **Udacity / AWS AI & ML Scholarship Program — AWS Machine Learning Fundamentals Nanodegree**, focused on training, evaluating, and reporting tabular machine learning models with AutoGluon to predict bike sharing demand.
 
